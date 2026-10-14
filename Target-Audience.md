@@ -8,4 +8,4 @@ The main platform that development will take place on is iOS. Specifically devic
 
 ## Target Orientation
 
-The game will be exclusively landscape as it will require both fingers for the control scheme and will need the player to remain focused. Portrait mode could theoretically be possible for a tower defence game however, tower placement may require the other hand to be engaged defeating the convenience of portrait. This will also allow for better interface and easier display of information to the player
+The game will be exclusively landscape as it will require both fingers for the control scheme and will need the player to remain focused. Portrait mode could theoretically be possible for a tower defence game however, tower placement may require the other hand to be engaged removing the convenience of portrait. This will also allow for the maps and interface to be displayed more effectively for a tower defence game.
