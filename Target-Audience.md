@@ -4,7 +4,7 @@ The primary audience will be people from the ages 10-18 who enjoy progression, u
 
 ## Target Platform
 
-The main platform that development will take place on is iOS. Specifically devices from the iPhone 14 Pro onwards as this is the device I am currently using for development. While ideally I would like to develop for both Android and iOS to keep scope realistic I will primarily target Newer versions of iOS (currently iOS 27).
+The main platform for development and the target platform for release will be iOS. Specifically devices from the iPhone 14 Pro onwards as this is the device I am currently using for development. While ideally I would like to develop for both Android and iOS to keep scope realistic I will primarily target Newer versions of iOS (currently iOS 27). If time allows I can try to test and back port the game for older iPhones such as the iPhone SE 2020 which still feature a home button, but can still use newer iOS versions. This will be a challenge as the aspect ratio and screen size will be completely different.
 
 ## Target Orientation
 
