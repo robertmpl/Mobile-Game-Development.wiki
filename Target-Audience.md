@@ -9,8 +9,3 @@ The main platform for development and the target platform for release will be iO
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/8bf082f7-a7b9-4ecc-99b4-fe082f4a8c60" />
 
 <img width="339" height="300" alt="image" src="https://github.com/user-attachments/assets/9f2cb813-299d-489b-88d3-6c8b7613576f" />
-
-
-## Target Orientation
-
-The game will be exclusively landscape as it will require both fingers for the control scheme and will need the player to remain focused. Portrait mode could theoretically be possible for a tower defence game however, tower placement may require the other hand to be engaged removing the convenience of portrait. This will also allow for the maps and interface to be displayed more effectively for a tower defence game.
