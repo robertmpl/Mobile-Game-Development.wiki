@@ -11,7 +11,9 @@ A features of this interface is the sliding tower purchase and upgrade dock. Thi
 
 ## Touch-Control Scheme
 
-The touch control scheme will be basic for this game as it will not require advanced gestures for its gameplay. It will mainly consist of tap to select and tap to place with drag support for quicker placement. Having two different options for controls allows for a wider accessibility and user preference.
+The touch control scheme will be basic for this game as it will not require advanced gestures for its gameplay. It will mainly consist of tap-to-select and tap-to-place with drag support for quicker placement. Having two different options for controls allows for a wider accessibility and user preference. This also allows players to hold the devices in numerous ways such as using both thumbs to play or holding with one hand and using a finger as a stylus. Touch controls will have visual and audio responses to make them satisfying and clear while also serving to confirm player actions.
+
+To expand on the drag placement of towers, for it to function the player must drag the tower out of the tower dock and release their finger in a valid position to confirm placement. This is standard in tower defence games so it should be featured to for the game to feel polished.
 
 ## Mobile Features
 
