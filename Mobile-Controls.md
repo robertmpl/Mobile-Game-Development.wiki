@@ -2,7 +2,16 @@
 
 ## Interface Wireframes
 
+Here are some rough wireframe ideas for the game that display its critical information.
+
+<img width="800" height="430" alt="Wireframe" src="https://github.com/user-attachments/assets/b44ac5a3-fea5-46e0-b0e4-6c4a5420d5d8" />
+<img width="800" height="430" alt="Wireframe-2" src="https://github.com/user-attachments/assets/ca3d09c1-4008-46d0-8806-c6d642f67179" />
+
+A features of this interface is the sliding tower purchase and upgrade dock. This allows the player to hide a part of the interface allowing for a better view of the map.
+
 ## Touch-Control Scheme
+
+The touch control scheme will be basic for this game as it will not require advanced gestures for its gameplay. It will mainly consist of tap to select and tap to place with drag support for quicker placement. Having two different options for controls allows for a wider accessibility and user preference.
 
 ## Mobile Features
 
