@@ -21,3 +21,7 @@ The following are the different levels of loops that will be found within the ga
 **Macro Loop**: Complete Level -> Get Rewards -> Unlock/Upgrade Towers -> Progress To Harder Level.  
 **Level Loop**: Start Level -> Prepare Defences -> Survive Waves of Enemies -> Adapt & Upgrade Defences -> Defeat Final Wave -> Collect rewards and move to next level.  
 **Wave Loop**: Prepare Defences -> Start Wave -> Survive Wave -> Get Money for Upgrades.
+
+## Target Orientation
+
+The game will be exclusively landscape as it will require both fingers for the control scheme and will need the player to remain focused. Portrait mode could theoretically be possible for a tower defence game however, tower placement may require the other hand to be engaged removing the convenience of portrait. This will also allow for the maps and interface to be displayed more effectively for a tower defence game.
