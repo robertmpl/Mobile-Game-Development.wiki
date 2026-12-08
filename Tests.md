@@ -21,5 +21,9 @@ A general test to see if all new tower features are working correctly on mobile.
 
 ### Outcome
 
+All features work as expected as well as new haptic responses that were added. Some visual and one significant bug occurred. The level complete screen appears when the last wave begins rather than upon completing it.
+
 ### Defects
+
+The button to reveal the tower panel for placing towers is obstructed by the dynamic island (iPhone camera cutout) when playing in that specific device orientation. Level completion is displayed before the level is complete
 
