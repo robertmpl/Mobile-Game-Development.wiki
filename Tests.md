@@ -50,3 +50,26 @@ Haptics can be toggled in the settings panel which works as expected allowing th
 
 The game can be viewed in portrait mode which is not an intended way to play, the game does not function properly this way. Some UI doesn't look stylistically seamless with the screen that is outside the safe area.
 
+## Test #3
+
+### Device Details
+
+Device: iPhone 18 Pro Max.  
+Processor: Apple A20 Pro.  
+
+Screen Size: 6.9 inches.   
+Resolution: 2868 x 1320.   
+Pixel Density: 460 PPI. 
+
+### Test Description
+
+Testing if the game handles losing focus correctly. The game should automatically pause when minimised or something overlaps it (like iOS control centre).
+
+### Outcome
+
+The game pauses as expected in different unfocused scenarios. When the control centre or notification screen is pulled down the game is paused. When the game is swiped up to see the different applications it also pauses. The game is visibly paused upon returning to the game.
+
+### Defects
+
+No unexpected defects occurred, however the game does not currently address when the game is force closed during gameplay.
+
